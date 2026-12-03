@@ -112,3 +112,24 @@ body {
     background-color: var(--baby-blue);
     color: #203659;
 }
+
+.nav-pills .nav-link:hover {
+    background-color: var(--baby-blue-ice);
+}
+
+.nav-pills .nav-link.active {
+    color: white;
+    background-color: var(--dusk-blue);
+}
+
+/* Reset tasks button */
+.btn-outline-primary {
+    color: var(--dusk-blue);
+    border-color: var(--dusk-blue);
+}
+
+.btn-outline-primary:hover {
+    color: white;
+    background-color: var(--dusk-blue);
+    border-color: var(--dusk-blue);
+}
