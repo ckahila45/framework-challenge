@@ -1,0 +1,114 @@
+:root {
+    --dry-sage: #CDC392;
+    --soft-linen: #E8E5DA;
+    --baby-blue: #9EB7E5;
+    --cornflower-blue: #648DE5;
+    --dusk-blue: #304C89;
+}
+
+body {
+    background-color: var(--soft-linen);
+    color: #26344a;
+}
+
+/* Navigation and dashboard header */
+.navbar, footer {
+    background-color: var(--dusk-blue);
+}
+
+.navbar .nav-link {
+    color: var(--soft-linen);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: white;
+    text-decoration: underline;
+}
+
+.dashboard-header {
+    background-color: var(--baby-blue);
+    border-left: 6px solid var(--dusk-blue);
+    color: #203659;
+}
+
+/* Dashboard cards and tank table */
+.card {
+    border: 1px solid #d5d9df;
+    border-radius: 12px;
+}
+
+#overview > .row:first-of-type .card {
+    border-top: 4px solid var(--cornflower-blue);
+}
+
+.card h2 {
+    color: var(--dusk-blue);
+}
+
+.text-primary {
+    color: var(--dusk-blue) !important;
+}
+
+.table-light {
+    --bs-table-bg: var(--baby-blue);
+    --bs-table-color: #203659;
+}
+
+.table td:nth-child(4) {
+    min-width: 125px;
+}
+
+.progress {
+    background-color: var(--soft-linen);
+    height: 20px;
+}
+
+.progress-bar {
+    background-color: var(--dusk-blue);
+}
+
+/* Alerts and buttons */
+.alert-warning {
+    --bs-alert-bg: var(--dry-sage);
+    --bs-alert-color: #3b351e;
+    --bs-alert-border-color: #b7ad7c;
+}
+
+.btn-warning {
+    --bs-btn-bg: var(--dry-sage);
+    --bs-btn-border-color: #b7ad7c;
+    --bs-btn-color: #3b351e;
+    --bs-btn-hover-bg: #b7ad7c;
+    --bs-btn-hover-border-color: #a79c6c;
+}
+
+.text-bg-warning {
+    background-color: var(--dry-sage) !important;
+    color: #3b351e !important;
+}
+
+/* Schedule and modal */
+.accordion-button {
+    color: var(--dusk-blue);
+    font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--baby-blue);
+    color: #203659;
+}
+
+.form-check-input:checked {
+    background-color: var(--dusk-blue);
+    border-color: var(--dusk-blue);
+}
+
+.form-check-input:checked + label {
+    text-decoration: line-through;
+}
+
+.modal-header {
+    background-color: var(--baby-blue);
+    color: #203659;
+}
