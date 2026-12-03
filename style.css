@@ -1,3 +1,4 @@
+/* HatchTrack color palette */
 :root {
     --dry-sage: #CDC392;
     --soft-linen: #E8E5DA;
@@ -28,18 +29,13 @@ body {
 
 .dashboard-header {
     background-color: var(--baby-blue);
-    border-left: 6px solid var(--dusk-blue);
     color: #203659;
 }
 
-/* Dashboard cards and tank table */
+/* Dashboard cards */
 .card {
     border: 1px solid #d5d9df;
     border-radius: 12px;
-}
-
-#overview > .row:first-of-type .card {
-    border-top: 4px solid var(--cornflower-blue);
 }
 
 .card h2 {
@@ -50,6 +46,7 @@ body {
     color: var(--dusk-blue) !important;
 }
 
+/* Tank table */
 .table-light {
     --bs-table-bg: var(--baby-blue);
     --bs-table-color: #203659;
@@ -59,6 +56,7 @@ body {
     min-width: 125px;
 }
 
+/* Progress bars */
 .progress {
     background-color: var(--soft-linen);
     height: 20px;
@@ -68,13 +66,19 @@ body {
     background-color: var(--dusk-blue);
 }
 
-/* Alerts and buttons */
+/* Alerts */
 .alert-warning {
     --bs-alert-bg: var(--dry-sage);
     --bs-alert-color: #3b351e;
     --bs-alert-border-color: #b7ad7c;
 }
 
+.text-bg-warning {
+    background-color: var(--dry-sage) !important;
+    color: #3b351e !important;
+}
+
+/* Buttons */
 .btn-warning {
     --bs-btn-bg: var(--dry-sage);
     --bs-btn-border-color: #b7ad7c;
@@ -83,12 +87,17 @@ body {
     --bs-btn-hover-border-color: #a79c6c;
 }
 
-.text-bg-warning {
-    background-color: var(--dry-sage) !important;
-    color: #3b351e !important;
+.btn-outline-primary {
+    --bs-btn-color: var(--dusk-blue);
+    --bs-btn-border-color: var(--dusk-blue);
+    --bs-btn-hover-color: white;
+    --bs-btn-hover-bg: var(--dusk-blue);
+    --bs-btn-hover-border-color: var(--dusk-blue);
+    --bs-btn-active-bg: var(--dusk-blue);
+    --bs-btn-active-border-color: var(--dusk-blue);
 }
 
-/* Schedule and modal */
+/* Daily schedule accordion */
 .accordion-button {
     color: var(--dusk-blue);
     font-weight: 500;
@@ -99,6 +108,7 @@ body {
     color: #203659;
 }
 
+/* Task checkboxes */
 .form-check-input:checked {
     background-color: var(--dusk-blue);
     border-color: var(--dusk-blue);
@@ -108,28 +118,23 @@ body {
     text-decoration: line-through;
 }
 
+/* Tank alert modal */
 .modal-header {
     background-color: var(--baby-blue);
     color: #203659;
 }
 
+/* Water quality tabs */
+.nav-pills .nav-link {
+    color: var(--dusk-blue);
+    background-color: var(--soft-linen);
+}
+
 .nav-pills .nav-link:hover {
-    background-color: var(--baby-blue-ice);
+    background-color: var(--baby-blue);
 }
 
 .nav-pills .nav-link.active {
     color: white;
     background-color: var(--dusk-blue);
-}
-
-/* Reset tasks button */
-.btn-outline-primary {
-    color: var(--dusk-blue);
-    border-color: var(--dusk-blue);
-}
-
-.btn-outline-primary:hover {
-    color: white;
-    background-color: var(--dusk-blue);
-    border-color: var(--dusk-blue);
 }
